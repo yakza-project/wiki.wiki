@@ -59,25 +59,20 @@
 
 - [지난 3년간 웹사이트와 모바일앱, 장애인 정보접근성 향상돼](http://beminor.com/detail.php?number=9384&thread=04r08)
 
-
-#### 분류 중
-- [‘장애인 헬프 앱 개발 콘테스트’ 참가자 모집한다](http://beminor.com/detail.php?number=11073&thread=04r09)
-  - http://www.green-light.co.kr/Board/AutoEver/List.aspx
-
-- [재난 나면 장애인은 어디로? 대피소 편의시설 부족](http://beminor.com/detail.php?number=9509&thread=04r08)
-
-- [서울시, 보행 불편 감시하는 '거리 모니터링단' 발족](http://beminor.com/detail.php?number=9375&thread=04r08)
-
-- [장애인의 모바일 앱 접근성, 아직도 ‘깜깜’](http://beminor.com/detail.php?number=10737&thread=04r08)
-
 - ['모바일 세상'에서 소외되는 장애인..."법 조항 강화해야"](http://beminor.com/detail.php?number=8760&thread=04r01)
-
-- [저상버스가 와도 버스타기 어려운 건 왜?](http://beminor.com/detail.php?number=8743&thread=04r01)
-
-- [수원에서 의정부까지, 휠체어 탄 장애인은 어떻게 갈까?](http://beminor.com/detail.php?number=7152&thread=04r01)
 
 - [인기 모바일 앱 다수, 시각장애인 사용 어렵다](http://beminor.com/detail.php?number=6998&thread=04r01)
 
 - [스마트폰 보유율, 장애인은 1/3 수준](http://beminor.com/detail.php?number=5328&thread=04r01)
+
+
+#### 오프라인
+- [재난 나면 장애인은 어디로? 대피소 편의시설 부족](http://beminor.com/detail.php?number=9509&thread=04r08)
+
+- [서울시, 보행 불편 감시하는 '거리 모니터링단' 발족](http://beminor.com/detail.php?number=9375&thread=04r08)
+
+- [저상버스가 와도 버스타기 어려운 건 왜?](http://beminor.com/detail.php?number=8743&thread=04r01)
+
+- [수원에서 의정부까지, 휠체어 탄 장애인은 어떻게 갈까?](http://beminor.com/detail.php?number=7152&thread=04r01)
 
 - [1회 스마트 나눔 모바일 앱 공모전 작품 접수](http://beminor.com/detail.php?number=2799&thread=04r09)
