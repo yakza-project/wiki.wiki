@@ -56,22 +56,22 @@
 
 - [장애인의 모바일 앱 접근성, 아직도 ‘깜깜’](http://beminor.com/detail.php?number=10737&thread=04r08)
 
-- http://beminor.com/detail.php?number=8760&thread=04r01
+- ['모바일 세상'에서 소외되는 장애인..."법 조항 강화해야"](http://beminor.com/detail.php?number=8760&thread=04r01)
 
-- http://beminor.com/detail.php?number=1808&thread=04r09
+- [스마트폰으로 수화 배울 수 있는 애플리케이션 나와](http://beminor.com/detail.php?number=1808&thread=04r09)
 
-- http://beminor.com/detail.php?number=8743&thread=04r01
+- [저상버스가 와도 버스타기 어려운 건 왜?](http://beminor.com/detail.php?number=8743&thread=04r01)
 
-- http://beminor.com/detail.php?number=7853&thread=04r09
+- [시각장애인 위한 앱 ‘커뮤니티 맵핑’ 출시](http://beminor.com/detail.php?number=7853&thread=04r09)
 
-- http://beminor.com/detail.php?number=7835&thread=04r09
+- [시각·청각 장애인 위한 '영상자료관' 앱 출시](http://beminor.com/detail.php?number=7835&thread=04r09)
 
-- http://beminor.com/detail.php?number=7432&thread=04r09
+- [휠체어 여행자들을 위한 여행앱 ‘동글락여행’](http://beminor.com/detail.php?number=7432&thread=04r09)
 
-- http://beminor.com/detail.php?number=7152&thread=04r01
+- [수원에서 의정부까지, 휠체어 탄 장애인은 어떻게 갈까?](http://beminor.com/detail.php?number=7152&thread=04r01)
 
-- http://beminor.com/detail.php?number=6998&thread=04r01
+- [인기 모바일 앱 다수, 시각장애인 사용 어렵다](http://beminor.com/detail.php?number=6998&thread=04r01)
 
-- http://beminor.com/detail.php?number=5328&thread=04r01
+- [스마트폰 보유율, 장애인은 1/3 수준](http://beminor.com/detail.php?number=5328&thread=04r01)
 
-- http://beminor.com/detail.php?number=2799&thread=04r09
+- [1회 스마트 나눔 모바일 앱 공모전 작품 접수](http://beminor.com/detail.php?number=2799&thread=04r09)
