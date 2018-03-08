@@ -3,9 +3,14 @@
 - [정부서비스알리미](http://www.gov30.go.kr)
   - [사회복지 서비스로 검색](http://www.gov30.go.kr/serviceList/serviceList.jsp?cl_code=001&upper_code_id=000005)
 
-# 앱
-## 서울지하철 교통약자 환승지도
+# IT 활용 예
+## 소프트웨어
+### 서울지하철 교통약자 환승지도
 - https://www.wearemuui.com/kr/specialproject/
+
+## 하드웨어
+### 시·청각장애인에게 자막과 화면 해설을… 이렇게 ‘같이’ 영화 보면 안 돼요?
+- http://beminor.com/detail.php?number=11450&thread=04r10
 
 ## 기사
 - [비마이너](http://beminor.com/detail.php?number=11947)
