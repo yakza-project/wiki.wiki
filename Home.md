@@ -9,4 +9,4 @@
 
 ## 기사
 - [비마이너](http://beminor.com/detail.php?number=11947)
-  - [휠체어 탄 장애인, 서울 지하철 환승하기 힘들 땐 ‘이 지도’ 보세요](http://beminor.com/detail.php?number=11947)
+  - [휠체어 탄 장애인, 서울 지하철 환승하기 힘들 땐 ‘이 지도’ 보세요](http://beminor.com/detail.php?number=11947) (2018.03.06)
