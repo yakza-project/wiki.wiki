@@ -2,3 +2,10 @@
   - [서울시 사회적 약자에 대한 시민의식 통계](http://data.seoul.go.kr/dataList/datasetView.do?infId=OA-12488&srvType=C&serviceKind=1&currentPageNo=&searchValue=&searchKey=)
 - [정부서비스알리미](http://www.gov30.go.kr)
   - [사회복지 서비스로 검색](http://www.gov30.go.kr/serviceList/serviceList.jsp?cl_code=001&upper_code_id=000005)
+
+# 앱
+
+
+## 기사
+- [비마이너](http://beminor.com/detail.php?number=11947)
+  - [휠체어 탄 장애인, 서울 지하철 환승하기 힘들 땐 ‘이 지도’ 보세요](http://beminor.com/detail.php?number=11947)
