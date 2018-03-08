@@ -23,3 +23,5 @@
 - (2017.03.17) [장애인의 모바일 앱 접근성, 아직도 ‘깜깜’](http://beminor.com/detail.php?number=10737&thread=04r08)
 
 - (2017.02.10) [발달장애인 의사소통 지원하는 ‘아이카드’ 앱 출시](http://beminor.com/detail.php?number=10625&thread=04r09)
+
+- (2017.02.06) [모바일에도 정당한 편의 제공을… 시각장애계 “장차법 개정안 환영”](http://beminor.com/detail.php?number=10605&thread=04r03)
