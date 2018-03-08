@@ -10,8 +10,8 @@
 - https://www.wearemuui.com/kr/specialproject/
 
 ## 하드웨어
-#### 시·청각장애인에게 자막과 화면 해설을… 이렇게 ‘같이’ 영화 보면 안 돼요?
-- http://beminor.com/detail.php?number=11450&thread=04r10
+#### 엡손이 제작한 스마트 안경
+- (2017.10.13)[시·청각장애인에게 자막과 화면 해설을… 이렇게 ‘같이’ 영화 보면 안 돼요?](http://beminor.com/detail.php?number=11450&thread=04r10)
 
 ## 공모전
 - ‘장애인 헬프 앱 개발 콘테스트’ 참가자 모집한다
