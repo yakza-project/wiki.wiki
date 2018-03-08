@@ -6,12 +6,12 @@
 # IT 활용 예
 ## 소프트웨어
 #### 서울지하철 교통약자 환승지도
+- (2018.03.06) [휠체어 탄 장애인, 서울 지하철 환승하기 힘들 땐 ‘이 지도’ 보세요](http://beminor.com/detail.php?number=11947)
 - https://www.wearemuui.com/kr/specialproject/
 
 ## 하드웨어
 #### 시·청각장애인에게 자막과 화면 해설을… 이렇게 ‘같이’ 영화 보면 안 돼요?
 - http://beminor.com/detail.php?number=11450&thread=04r10
 
-## 기사
-- [비마이너](http://beminor.com/detail.php?number=11947)
-  - (2018.03.06) [휠체어 탄 장애인, 서울 지하철 환승하기 힘들 땐 ‘이 지도’ 보세요](http://beminor.com/detail.php?number=11947)
+## 공모전
+- ‘장애인 헬프 앱 개발 콘테스트’ 참가자 모집한다
