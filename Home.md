@@ -27,13 +27,13 @@
 
 - [서울메트로 ‘지하철안전지킴이’ 앱, 교통약자 편의 기능 더했다](http://beminor.com/detail.php?number=10368&thread=04r09)
 
+- [발달장애인 의사소통 지원하는 ‘아이카드’ 앱 출시](http://beminor.com/detail.php?number=10625&thread=04r09)
+
 
 #### 하드웨어
 - [시·청각장애인에게 자막과 화면 해설을… 이렇게 ‘같이’ 영화 보면 안 돼요?](http://beminor.com/detail.php?number=11450&thread=04r10)
 
 - [강남구, 시각장애인 보행 돕는 사물인터넷 무장애길 도입](http://beminor.com/detail.php?number=11205&thread=04r09)
-
-- [발달장애인 의사소통 지원하는 ‘아이카드’ 앱 출시](http://beminor.com/detail.php?number=10625&thread=04r09)
 
 
 #### 접근성
