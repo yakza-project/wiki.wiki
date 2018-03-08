@@ -4,32 +4,44 @@
   - [사회복지 서비스로 검색](http://www.gov30.go.kr/serviceList/serviceList.jsp?cl_code=001&upper_code_id=000005)
 
 ## IT 관련
-#### 소프트웨어
-- [휠체어 탄 장애인, 서울 지하철 환승하기 힘들 땐 ‘이 지도’ 보세요](http://beminor.com/detail.php?number=11947)
-  - https://www.wearemuui.com/kr/specialproject/
+### 소프트웨어
+#### 시각
 - [공공기관 정보공개 통지서, 음성으로 듣는다](http://beminor.com/detail.php?number=11004&thread=04r09)
 
 - [서울시, 시각장애인의 눈 ‘엔젤아이즈 앱’ 전국적으로 확대](http://beminor.com/detail.php?number=9998&thread=04r09)
-
-- [서울 중구지역 장애인 편의시설 정보 담은 ‘앱’ 출시](http://beminor.com/detail.php?number=9228&thread=04r09)
-
-- [아이폰으로도 장애인콜택시 이용 간편하게!](http://beminor.com/detail.php?number=9218&thread=04r08)
-
-- [건보공단, 모바일 수화 상담 서비스 시작](http://beminor.com/detail.php?number=9025&thread=04r09)
-
-- [스마트폰으로 수화 배울 수 있는 애플리케이션 나와](http://beminor.com/detail.php?number=1808&thread=04r09)
 
 - [시각장애인 위한 앱 ‘커뮤니티 맵핑’ 출시](http://beminor.com/detail.php?number=7853&thread=04r09)
 
 - [시각·청각 장애인 위한 '영상자료관' 앱 출시](http://beminor.com/detail.php?number=7835&thread=04r09)
 
+
+#### 청각
+- [건보공단, 모바일 수화 상담 서비스 시작](http://beminor.com/detail.php?number=9025&thread=04r09)
+
+- [스마트폰으로 수화 배울 수 있는 애플리케이션 나와](http://beminor.com/detail.php?number=1808&thread=04r09)
+
+- [시각·청각 장애인 위한 '영상자료관' 앱 출시](http://beminor.com/detail.php?number=7835&thread=04r09)
+
+- [촛불집회, ‘문자통역’으로 농인을 향한 문 열린다](http://beminor.com/detail.php?number=10389&thread=04r01)
+
+
+#### 이동
+- [휠체어 탄 장애인, 서울 지하철 환승하기 힘들 땐 ‘이 지도’ 보세요](http://beminor.com/detail.php?number=11947)
+  - https://www.wearemuui.com/kr/specialproject/
+
+- [아이폰으로도 장애인콜택시 이용 간편하게!](http://beminor.com/detail.php?number=9218&thread=04r08)
+
 - [휠체어 여행자들을 위한 여행앱 ‘동글락여행’](http://beminor.com/detail.php?number=7432&thread=04r09)
 
 - [서울메트로 ‘지하철안전지킴이’ 앱, 교통약자 편의 기능 더했다](http://beminor.com/detail.php?number=10368&thread=04r09)
 
+
+#### 발달
 - [발달장애인 의사소통 지원하는 ‘아이카드’ 앱 출시](http://beminor.com/detail.php?number=10625&thread=04r09)
 
-- [촛불집회, ‘문자통역’으로 농인을 향한 문 열린다](http://beminor.com/detail.php?number=10389&thread=04r01)
+
+#### 정보
+- [서울 중구지역 장애인 편의시설 정보 담은 ‘앱’ 출시](http://beminor.com/detail.php?number=9228&thread=04r09)
 
 - [1회 스마트 나눔 모바일 앱 공모전 작품 접수](http://beminor.com/detail.php?number=2799&thread=04r09)
 
