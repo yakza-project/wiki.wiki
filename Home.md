@@ -31,6 +31,8 @@
 
 - [촛불집회, ‘문자통역’으로 농인을 향한 문 열린다](http://beminor.com/detail.php?number=10389&thread=04r01)
 
+- [1회 스마트 나눔 모바일 앱 공모전 작품 접수](http://beminor.com/detail.php?number=2799&thread=04r09)
+
 
 #### 하드웨어
 - [시·청각장애인에게 자막과 화면 해설을… 이렇게 ‘같이’ 영화 보면 안 돼요?](http://beminor.com/detail.php?number=11450&thread=04r10)
@@ -74,5 +76,3 @@
 - [저상버스가 와도 버스타기 어려운 건 왜?](http://beminor.com/detail.php?number=8743&thread=04r01)
 
 - [수원에서 의정부까지, 휠체어 탄 장애인은 어떻게 갈까?](http://beminor.com/detail.php?number=7152&thread=04r01)
-
-- [1회 스마트 나눔 모바일 앱 공모전 작품 접수](http://beminor.com/detail.php?number=2799&thread=04r09)
