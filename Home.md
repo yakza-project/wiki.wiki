@@ -15,8 +15,8 @@
 #### 청각
 - [건보공단, 모바일 수화 상담 서비스 시작](http://beminor.com/detail.php?number=9025&thread=04r09)
 - [스마트폰으로 수화 배울 수 있는 애플리케이션 나와](http://beminor.com/detail.php?number=1808&thread=04r09)
-- [시각·청각 장애인 위한 '영상자료관' 앱 출시](http://beminor.com/detail.php?number=7835&thread=04r09)
 - [촛불집회, ‘문자통역’으로 농인을 향한 문 열린다](http://beminor.com/detail.php?number=10389&thread=04r01)
+- [시각·청각 장애인 위한 '영상자료관' 앱 출시](http://beminor.com/detail.php?number=7835&thread=04r09)
 
 
 #### 이동
