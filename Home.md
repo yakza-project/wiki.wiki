@@ -3,7 +3,7 @@
 - [정부서비스알리미](http://www.gov30.go.kr)
   - [사회복지 서비스로 검색](http://www.gov30.go.kr/serviceList/serviceList.jsp?cl_code=001&upper_code_id=000005)
 
-## 소프트웨어
+## IT 관련
 - (2018.03.06) [휠체어 탄 장애인, 서울 지하철 환승하기 힘들 땐 ‘이 지도’ 보세요](http://beminor.com/detail.php?number=11947)
   - https://www.wearemuui.com/kr/specialproject/
 - (2017.07.27) [강남구, 시각장애인 보행 돕는 사물인터넷 무장애길 도입](http://beminor.com/detail.php?number=11205&thread=04r09)
