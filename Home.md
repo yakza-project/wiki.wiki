@@ -3,7 +3,6 @@
 - [정부서비스알리미](http://www.gov30.go.kr)
   - [사회복지 서비스로 검색](http://www.gov30.go.kr/serviceList/serviceList.jsp?cl_code=001&upper_code_id=000005)
 
-# IT 활용 예
 ## 소프트웨어
 #### 서울지하철 교통약자 환승지도
 - (2018.03.06) [휠체어 탄 장애인, 서울 지하철 환승하기 힘들 땐 ‘이 지도’ 보세요](http://beminor.com/detail.php?number=11947)
