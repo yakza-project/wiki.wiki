@@ -11,6 +11,9 @@
 #### 문서 -> 음성
 - (2017.05.29) [공공기관 정보공개 통지서, 음성으로 듣는다](http://beminor.com/detail.php?number=11004&thread=04r09)
 
+#### 소프트웨어 접근성 문제
+- (2017.03.20) [시각장애인은 인터넷 강의도 듣지 말라고?](http://beminor.com/detail.php?number=10752&thread=04r08)
+
 ## 하드웨어
 #### 엡손이 제작한 스마트 안경
 - (2017.10.13) [시·청각장애인에게 자막과 화면 해설을… 이렇게 ‘같이’ 영화 보면 안 돼요?](http://beminor.com/detail.php?number=11450&thread=04r10)
