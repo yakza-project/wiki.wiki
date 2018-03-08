@@ -1,1 +1,5 @@
-Welcome to the wiki wiki!
+- [서울열린데이터광장](http://data.seoul.go.kr)
+  - [서울시 사회적 약자에 대한 시민의식 통계](http://data.seoul.go.kr/dataList/datasetView.do?infId=OA-12488&srvType=C&serviceKind=1&currentPageNo=&searchValue=&searchKey=)
+- [정부서비스알리미](http://www.gov30.go.kr)
+  - 서울열린데이터광장 > 데이터 참여, 소통 메뉴 > 화면 중 데이터 개방에서 정부 3.0 사용방법 눌러서 접근함.
+  - [사회복지 서비스로 검색](http://www.gov30.go.kr/serviceList/serviceList.jsp?cl_code=001&upper_code_id=000005)
