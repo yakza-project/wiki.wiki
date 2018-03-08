@@ -27,3 +27,32 @@
 - (2017.02.06) [모바일에도 정당한 편의 제공을… 시각장애계 “장차법 개정안 환영”](http://beminor.com/detail.php?number=10605&thread=04r03)
 
 - (2017.01.20) [미래부, ‘장애인·노인 정보통신 분야 접근성 높이겠다’](http://beminor.com/detail.php?number=10548&thread=04r08)
+
+- [은행 가지 않아도 시각장애인 계좌 개설 가능해진다](http://beminor.com/detail.php?number=10533&thread=04r09)
+
+- [설 명절 열차 승차권 예매, 시각장애인 접근성은 꽝](http://beminor.com/detail.php?number=10508&thread=04r08)
+
+- [청각장애인인데 ARS 듣고 본인 인증? 금융 서비스 이용 어렵다](http://beminor.com/detail.php?number=10436&thread=04r08)
+
+- [촛불집회, ‘문자통역’으로 농인을 향한 문 열린다](http://beminor.com/detail.php?number=10389&thread=04r01)
+
+- [농인에게 다가가지 못하는 '광장의 언어'](http://beminor.com/detail.php?number=10385&thread=04r03)
+
+- [서울메트로 ‘지하철안전지킴이’ 앱, 교통약자 편의 기능 더했다](http://beminor.com/detail.php?number=10368&thread=04r09)
+
+- [서울시, 시각장애인의 눈 ‘엔젤아이즈 앱’ 전국적으로 확대](http://beminor.com/detail.php?number=9998&thread=04r09)
+
+- [재난 나면 장애인은 어디로? 대피소 편의시설 부족](http://beminor.com/detail.php?number=9509&thread=04r08)
+
+- [지난 3년간 웹사이트와 모바일앱, 장애인 정보접근성 향상돼](http://beminor.com/detail.php?number=9384&thread=04r08)
+
+- [서울시, 보행 불편 감시하는 '거리 모니터링단' 발족](http://beminor.com/detail.php?number=9375&thread=04r08)
+
+- [서울 중구지역 장애인 편의시설 정보 담은 ‘앱’ 출시](http://beminor.com/detail.php?number=9228&thread=04r09)
+
+- [아이폰으로도 장애인콜택시 이용 간편하게!](http://beminor.com/detail.php?number=9218&thread=04r08)
+
+- [건보공단, 모바일 수화 상담 서비스 시작](http://beminor.com/detail.php?number=9025&thread=04r09)
+
+- [장애인의 모바일 앱 접근성, 아직도 ‘깜깜’](http://beminor.com/detail.php?number=10737&thread=04r08)
+
