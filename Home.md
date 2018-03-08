@@ -15,3 +15,4 @@
 
 ## 공모전
 - (2017.06.21) [‘장애인 헬프 앱 개발 콘테스트’ 참가자 모집한다](http://beminor.com/detail.php?number=11073&thread=04r09)
+  - http://www.green-light.co.kr/Board/AutoEver/List.aspx
