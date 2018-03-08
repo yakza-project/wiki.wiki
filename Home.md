@@ -29,6 +29,8 @@
 
 - [발달장애인 의사소통 지원하는 ‘아이카드’ 앱 출시](http://beminor.com/detail.php?number=10625&thread=04r09)
 
+- [촛불집회, ‘문자통역’으로 농인을 향한 문 열린다](http://beminor.com/detail.php?number=10389&thread=04r01)
+
 
 #### 하드웨어
 - [시·청각장애인에게 자막과 화면 해설을… 이렇게 ‘같이’ 영화 보면 안 돼요?](http://beminor.com/detail.php?number=11450&thread=04r10)
@@ -52,8 +54,6 @@
 - [설 명절 열차 승차권 예매, 시각장애인 접근성은 꽝](http://beminor.com/detail.php?number=10508&thread=04r08)
 
 - [청각장애인인데 ARS 듣고 본인 인증? 금융 서비스 이용 어렵다](http://beminor.com/detail.php?number=10436&thread=04r08)
-
-- [촛불집회, ‘문자통역’으로 농인을 향한 문 열린다](http://beminor.com/detail.php?number=10389&thread=04r01)
 
 - [농인에게 다가가지 못하는 '광장의 언어'](http://beminor.com/detail.php?number=10385&thread=04r03)
 
