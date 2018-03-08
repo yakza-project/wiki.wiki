@@ -56,3 +56,22 @@
 
 - [장애인의 모바일 앱 접근성, 아직도 ‘깜깜’](http://beminor.com/detail.php?number=10737&thread=04r08)
 
+- http://beminor.com/detail.php?number=8760&thread=04r01
+
+- http://beminor.com/detail.php?number=1808&thread=04r09
+
+- http://beminor.com/detail.php?number=8743&thread=04r01
+
+- http://beminor.com/detail.php?number=7853&thread=04r09
+
+- http://beminor.com/detail.php?number=7835&thread=04r09
+
+- http://beminor.com/detail.php?number=7432&thread=04r09
+
+- http://beminor.com/detail.php?number=7152&thread=04r01
+
+- http://beminor.com/detail.php?number=6998&thread=04r01
+
+- http://beminor.com/detail.php?number=5328&thread=04r01
+
+- http://beminor.com/detail.php?number=2799&thread=04r09
