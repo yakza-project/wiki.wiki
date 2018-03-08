@@ -46,13 +46,13 @@
 - [1회 스마트 나눔 모바일 앱 공모전 작품 접수](http://beminor.com/detail.php?number=2799&thread=04r09)
 
 
-#### 하드웨어
+### 하드웨어
 - [시·청각장애인에게 자막과 화면 해설을… 이렇게 ‘같이’ 영화 보면 안 돼요?](http://beminor.com/detail.php?number=11450&thread=04r10)
 
 - [강남구, 시각장애인 보행 돕는 사물인터넷 무장애길 도입](http://beminor.com/detail.php?number=11205&thread=04r09)
 
 
-#### 접근성
+### 접근성
 - [시각장애인에겐 아직도 불편한 ‘간편 결제 앱’](http://beminor.com/detail.php?number=11013&thread=04r08)
 
 - [시각장애인은 인터넷 강의도 듣지 말라고?](http://beminor.com/detail.php?number=10752&thread=04r08)
@@ -80,7 +80,7 @@
 - [스마트폰 보유율, 장애인은 1/3 수준](http://beminor.com/detail.php?number=5328&thread=04r01)
 
 
-#### 오프라인
+### 오프라인
 - [재난 나면 장애인은 어디로? 대피소 편의시설 부족](http://beminor.com/detail.php?number=9509&thread=04r08)
 
 - [서울시, 보행 불편 감시하는 '거리 모니터링단' 발족](http://beminor.com/detail.php?number=9375&thread=04r08)
